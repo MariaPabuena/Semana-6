@@ -1,0 +1,13 @@
+Al enviar una petición POST a la ruta http://localhost:3000/registro con el siguiente JSON:
+{
+"nombre": "Maria",
+"mensaje": "Hola comunidad"
+}
+El servidor responde con:
+{
+"estado": "Datos recibidos",
+"nombre": "Maria",
+"mensaje": "Hola comunidad"
+}
+Esto demuestra que la aplicación recibe correctamente la información enviada por el usuario mediante req.body y la devuelve en formato JSON.
+
